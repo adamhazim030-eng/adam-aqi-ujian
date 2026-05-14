@@ -16,10 +16,10 @@
       <p>Lokasi: Kuala Lumpur</p>
     </div>
     <div class="status">
-      Status:
-      <span id="apiStatus">Sedang Memuatkan...</span>
+      Status: <span id="apiStatus">Sedang Memuatkan...</span>
     </div>
   </div>
+
   <div class="stats">
     <div class="card">
       <h3>Jumlah Sampel (24j)</h3>
@@ -30,9 +30,18 @@
       <h2 id="avgAQI">0</h2>
     </div>
   </div>
+
   <div class="chart-container">
     <h2>Trend Kualiti Udara (24 Jam Terakhir)</h2>
-    <canvas id="aqiChart"></canvas>
+    <div class="chart-wrapper">
+      <!-- chart-area memaksa lebar canvas supaya tidak penyek -->
+      <div class="chart-area">
+        <canvas id="aqiChart"></canvas>
+      </div>
+    </div>
+    <p style="font-size: 12px; color: #94a3b8; margin-top: 10px; text-align: center;">
+      * Slide carta ke kanan untuk lihat data seterusnya
+    </p>
   </div>
 </div>
 <script src="script.js"></script>
